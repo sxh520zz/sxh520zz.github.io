@@ -7,7 +7,8 @@ This static site runs directly from the repository root on GitHub Pages. Open
 
 ## Editing the homepage
 
-- Update the biography, affiliations, and publications in `index.html`.
+- Update the biography, affiliations, news, and publications in `index.html`.
+- Keep news in reverse chronological order, using the most precise confirmed dates. Move older entries to the disclosure below the four most recent items.
 - Place each publication in its year group. When adding a new year, update the
   year selector and give the heading a unique matching ID.
 - Edit `assets/css/style.css` for layout and typography. The page uses a sidebar

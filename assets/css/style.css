@@ -117,7 +117,16 @@ dl {
   gap: 12px 14px;
 }
 dt { font-size: 15px; line-height: 1.7; color: var(--muted); font-variant-numeric: tabular-nums; }
-#background dl { grid-template-columns: 152px minmax(0, 1fr); }
+#background dl { grid-template-columns: 156px minmax(0, 1fr); }
+#news dl { grid-template-columns: 116px minmax(0, 1fr); gap: 10px 14px; }
+#news dd { font-size: 15.5px; }
+#news details dl { margin-top: 14px; }
+#news a { text-decoration: underline; text-decoration-color: #9bb5c6; text-underline-offset: .16em; }
+#news a:hover { text-decoration-color: currentColor; }
+#achievements dl { grid-template-columns: 96px minmax(0, 1fr); }
+#achievements details dl { margin-top: 14px; }
+.contribution { font-size: 14px; color: var(--muted); }
+.venue a { font: 14px "Segoe UI", Arial, sans-serif; }
 details { font-size: 15px; margin-top: 18px; }
 summary { width: fit-content; }
 ul { padding-left: 20px; }
@@ -160,6 +169,9 @@ footer {
   dl { display: block; }
   dt:not(:first-child) { margin-top: 14px; }
   dt { font-size: 14px; }
+}
+@media (max-width: 365px) {
+  nav { display: grid; grid-template-columns: 1fr 1fr; }
 }
 @media print {
   body { border: 0; font-size: 11pt; }
