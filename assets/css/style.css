@@ -117,10 +117,7 @@ dl {
   gap: 12px 14px;
 }
 dt { font-size: 15px; line-height: 1.7; color: var(--muted); font-variant-numeric: tabular-nums; }
-dd h3 { font-size: 19px; line-height: 1.35; margin-bottom: 4px; }
-.project-note { margin-bottom: 14px; color: var(--muted); font-size: 15px; }
 #background dl { grid-template-columns: 152px minmax(0, 1fr); }
-#projects dl { row-gap: 18px; }
 details { font-size: 15px; margin-top: 18px; }
 summary { width: fit-content; }
 ul { padding-left: 20px; }
@@ -163,9 +160,6 @@ footer {
   dl { display: block; }
   dt:not(:first-child) { margin-top: 14px; }
   dt { font-size: 14px; }
-}
-@media (max-width: 365px) {
-  nav { display: grid; grid-template-columns: 1fr 1fr; }
 }
 @media print {
   body { border: 0; font-size: 11pt; }

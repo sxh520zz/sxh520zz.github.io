@@ -7,7 +7,7 @@ This static site runs directly from the repository root on GitHub Pages. Open
 
 ## Editing the homepage
 
-- Update the biography, affiliations, projects, and publications in `index.html`.
+- Update the biography, affiliations, and publications in `index.html`.
 - Place each publication in its year group. When adding a new year, update the
   year selector and give the heading a unique matching ID.
 - Edit `assets/css/style.css` for layout and typography. The page uses a sidebar
